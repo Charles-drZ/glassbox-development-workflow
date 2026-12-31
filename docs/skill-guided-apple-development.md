@@ -1,3 +1,5 @@
+> **Historical note:** this page describes an earlier version of the workflow. The current one is in the [README](../README.md).
+
 # Skill-guided Codex workflow for Apple-platform development
 
 **A practical engineering case study from an active SwiftUI, iOS and watchOS product.**
