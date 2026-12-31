@@ -1,3 +1,5 @@
+> **Historical note:** this page describes an earlier version of the workflow. The current one is in the [README](../README.md).
+
 [← Development workflow case study](../README.md)
 
 # Ticket lifecycle
